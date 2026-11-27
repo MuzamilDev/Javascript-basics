@@ -1,2 +1,2 @@
-# javascript
-Here I have clear all concepts related to JavaScript
+# Javascript-based-repository
+Here I have cleared all concepts related to JavaScript.
